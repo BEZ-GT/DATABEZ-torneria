@@ -1,4 +1,4 @@
-## little DB developed for the Database course
+## little POSTGRES DB developed for the Database course
 
 pretty basic really
 
